@@ -36,12 +36,9 @@ Protect wraps ClamAV so you can just run `protect_scan full` and forget about th
 
 ## Quick start
 
-```bash
-git clone https://github.com/<your-username>/protect.git
-cd protect
+```bashgit clone https://github.com/jjainam529/Protect-antivirus.git
+cd Protect-antivirus
 sudo bash install-protect.sh
-protect_scan test
-```
 
 Run the installer with `sudo` from your normal user account, because that user receives the notifications. `protect_scan test` scans the harmless [EICAR](https://www.eicar.org/) test file and quarantines it, so you know everything works.
 
