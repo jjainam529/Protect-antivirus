@@ -204,6 +204,3 @@ Lower `FULL_THREADS` or `TEMP_LIMIT` in `/etc/protect.conf`.
 
 Issues and pull requests are welcome. If you test it on a distro other than Fedora, please say how it went.
 
-## License
-
-MIT, see [LICENSE](LICENSE).
