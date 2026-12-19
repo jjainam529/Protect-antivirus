@@ -36,9 +36,12 @@ Protect wraps ClamAV so you can just run `protect_scan full` and forget about th
 
 ## Quick start
 
-```bashgit clone https://github.com/jjainam529/Protect-antivirus.git
+```bash
+git clone https://github.com/jjainam529/Protect-antivirus.git
 cd Protect-antivirus
 sudo bash install-protect.sh
+protect_scan test
+```
 
 Run the installer with `sudo` from your normal user account, because that user receives the notifications. `protect_scan test` scans the harmless [EICAR](https://www.eicar.org/) test file and quarantines it, so you know everything works.
 
@@ -200,4 +203,3 @@ Lower `FULL_THREADS` or `TEMP_LIMIT` in `/etc/protect.conf`.
 ## Contributing
 
 Issues and pull requests are welcome. If you test it on a distro other than Fedora, please say how it went.
-
